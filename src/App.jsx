@@ -3,6 +3,7 @@ import { hero, products } from './data'
 import Navbar from './component/Navbar'
 import Hero from './component/Hero'
 import VideoHero from './component/VideoHero'
+import Collaborate from './component/Collaborate'
 import Advantages from './component/Advantages'
 import Buyers from './component/Buyers'
 import Duo from './component/Duo'
@@ -56,6 +57,7 @@ export default function App() {
       {!hero.useVideo && <Navbar count={count} onBag={() => setBagOpen(true)} />}
       <main>
         {hero.useVideo ? <VideoHero onAdd={add} /> : <Hero onAdd={add} />}
+        <Collaborate />
         <Advantages onAdd={add} />
         <Buyers />
         <Duo onAdd={add} />

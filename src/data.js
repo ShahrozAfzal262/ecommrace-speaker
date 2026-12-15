@@ -79,3 +79,18 @@ export const footer = {
   legal: [['Terms & Conditions', '#'], ['Privacy Policy', '#']],
   social: [['youtube', 'YouTube', '#'], ['tiktok', 'TikTok', '#'], ['instagram', 'Instagram', '#']],
 }
+
+// The white section right after the video.
+export const collaborate = {
+  title: "Let's Collaborate",
+  lines: ['Feel free to inbox us for discussions and business inquiries.', 'Let’s create something amazing together! 🔥'],
+  email: 'hello@example.com',
+  card: 'Less Noise. More Sound.',
+  // SAMPLE NUMBERS: put your real figures here before the site goes live.
+  // up: true shows the small green arrow.
+  stats: [
+    { value: 15, suffix: '+', label: 'People behind the sound', up: false },
+    { value: 80, suffix: '+', label: 'Cities we deliver to', up: true },
+    { value: 200, suffix: '+', label: 'Speakers in happy homes', up: true },
+  ],
+}

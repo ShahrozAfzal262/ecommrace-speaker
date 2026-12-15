@@ -325,3 +325,30 @@
 html.lenis, html.lenis body { height: auto; }
 img.face { object-fit: cover; background: #2c2c30; }
 .review-logo { height: clamp(26px, 2.4vw, 40px); width: auto; mix-blend-mode: lighten; }
+
+/* ---------- White section after the video ---------- */
+.collab { padding: clamp(36px, 4.5vw, 70px) 20px clamp(50px, 6vw, 90px); background: #fff; color: #23232b; text-align: center; color-scheme: light; }
+.collab h2 { font: 700 clamp(1.5rem, 2.2vw, 2.25rem)/1.2 var(--sans); letter-spacing: -0.01em; color: #121216; margin-bottom: 0.9em; }
+.collab-text p { font-size: clamp(1.0625rem, 1.45vw, 1.5rem); line-height: 1.6; color: #34343c; }
+.collab a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.collab a:hover { color: #ff1464; }
+.collab :focus-visible { outline-color: #ff1464; }
+.collab-rule { display: grid; justify-items: center; gap: 22px; margin: clamp(26px, 3vw, 44px) auto; max-width: 760px; }
+.collab-rule i { width: 100%; height: 1px; background: repeating-linear-gradient(90deg, #9a9aa2 0 7px, transparent 7px 11px); }
+.collab-rule i + i { width: 32%; }
+.collab-card { position: relative; overflow: hidden; max-width: 1100px; margin-inline: auto; padding: clamp(34px, 4vw, 54px) 24px clamp(44px, 5vw, 66px); border-radius: 12px; background: #fff; box-shadow: inset 0 0 0 1px #e3e3e8; }
+.collab-ribbon { position: absolute; top: 0; right: 0; width: min(38%, 380px); height: 150px; }
+.collab-logo { position: absolute; top: clamp(30px, 3.6vw, 42px); left: clamp(24px, 3vw, 32px); width: clamp(40px, 5vw, 58px); height: auto; }
+.collab-card h3 { position: relative; font: 700 clamp(1.4rem, 2.6vw, 2.25rem)/1.2 var(--sans); letter-spacing: -0.02em; color: #23232b; margin: 0 clamp(56px, 18%, 220px) clamp(34px, 4.5vw, 60px); }
+.collab-card ul { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); max-width: 900px; margin-inline: auto; }
+.collab-card li { padding: 4px 12px 12px; }
+.collab-card li + li { border-left: 1px solid #dcdce2; }
+.collab-number { position: relative; display: inline-block; font: 600 clamp(2.75rem, 5.4vw, 4.25rem)/1.05 var(--sans); letter-spacing: -0.035em; color: #23232b; font-variant-numeric: tabular-nums; margin-bottom: 0.25em; }
+.collab-up { position: absolute; left: 100%; top: 0.08em; margin-left: 0.45em; color: #25c35a; font-size: 0.3em; }
+.collab-card li p:last-child { font-size: clamp(0.875rem, 1.15vw, 1.0625rem); color: #2c2c34; }
+@media (max-width: 860px) {
+  .collab-card ul { grid-template-columns: 1fr; }
+  .collab-card li + li { border-left: 0; border-top: 1px solid #e3e3e8; padding-top: 18px; margin-top: 10px; }
+  .collab-ribbon { width: 46%; height: 90px; }
+  .collab-card h3 { margin-inline: 52px 40px; text-align: left; }
+}
